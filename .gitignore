@@ -1,0 +1,28 @@
+# Environment & local overrides
+.env
+.env.*
+!.env.example
+sellbird.local.yaml
+
+# Runtime data & SQLite databases
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Build artifacts
+dist/
+sellbird
+sellbird-lite
+sellbird-linux-*
+sellbird-android-*
+*.exe
+*.gz
+*.b64
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
