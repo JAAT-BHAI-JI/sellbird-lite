@@ -11,13 +11,25 @@ Ultra-lightweight Go outreach platform (`sellbird 0.5.0-go`) with an embedded we
 
 ## Quickstart
 
+### Download prebuilt binary
+
+Grab the latest binary (`linux-amd64`, `linux-arm64`, or `android-arm64`) from [Releases](https://github.com/JAAT-BHAI-JI/sellbird-lite/releases):
+
+```bash
+# Example (Android/Termux ARM64)
+curl -fsSL -o ~/.local/bin/sellbird-lite \
+  https://github.com/JAAT-BHAI-JI/sellbird-lite/releases/latest/download/sellbird-lite-android-arm64
+chmod +x ~/.local/bin/sellbird-lite
+```
+
 ### Build from source
 
 Requires Go 1.24+:
 
 ```bash
-git clone https://github.com/<your-username>/sellbird-lite.git
+git clone https://github.com/JAAT-BHAI-JI/sellbird-lite.git
 cd sellbird-lite
+go mod tidy
 go build -ldflags="-s -w" -o sellbird-lite .
 ```
 
